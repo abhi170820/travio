@@ -56,7 +56,7 @@ const Home = () => {
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tight mb-5">
             <span className="bg-gradient-to-r from-indigo-400 via-fuchsia-400 to-pink-300 bg-clip-text text-transparent">
-              Meet. Match. Travel.
+              Meet Match Travel
             </span>
           </h1>
           <p className="mx-auto max-w-2xl text-base sm:text-lg md:text-2xl text-neutral-200 mb-8">
